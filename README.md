@@ -10,15 +10,15 @@ A curated collection of production-ready **n8n automation workflows** built for 
 
 | Workflow File | Title / Use Case | Key Integrations | Description |
 | :--- | :--- | :--- | :--- |
-| `5uQ8O0V4HDhC5Xsr.json` | **NBA Live AI Updates** | Schedule Trigger, HTTP Request, JavaScript, Slack | Fetches live NBA data, processes top scorer stats via JavaScript, and delivers formatted updates to Slack. |
-| `DREatpvc1kQ84Cgs.json` | **Upper / Lower Workout Split Tracker** | Google Gemini API, HTTP Request | Generates structured, high-energy HTML workout notifications tailored by training day. |
-| `geEUKAzhfMWRByzk.json` | **Chrome Extension AI Backend** | Webhook, AI Model | Webhook-driven backend connecting a custom Chrome extension to an AI model for real-time structured responses. |
-| `GSjGpLDEg2QaSgGc.json` | *TradingView Chart Analyzer* | Google Gemini, Form Trigger, Slack | *(Verify filename)* Analyzes uploaded chart images for technical insights and posts results to Slack. |
-| `qdmSLNjbQDRwaPoV.json` | *Add workflow title* | *Add nodes/services* | *Brief 1-sentence description.* |
-| `QhyziBJ6FRwBegrT.json` | *Add workflow title* | *Add nodes/services* | *Brief 1-sentence description.* |
-| `XXpUfrMoTYcHkW2P.json` | *Add workflow title* | *Add nodes/services* | *Brief 1-sentence description.* |
-| `yPI5q57dD52xXWdg.json` | *Add workflow title* | *Add nodes/services* | *Brief 1-sentence description.* |
-| `yZHmlybgQVhwYfiy.json` | *Add workflow title* | *Add nodes/services* | *Brief 1-sentence description.* |
+| `ai-lead-enrichment-&-auto-qualifier.json` | **AI Lead Enrichment & Auto-Qualifier** | Tally Trigger, Google Gemini, Google Sheets | Scores incoming leads (1–10), assigns fit tiers, and logs structured executive summaries into Google Sheets. |
+| `ai-lead-enrichment-qualifier-v2.json` | **AI Lead Enrichment & Auto-Qualifier (v2)** | Tally Trigger, Google Gemini, Google Sheets | Updated/alternative version of the automated AI lead qualification and scoring workflow. |
+| `anterior-posterior-workout-split.json` | **Anterior / Posterior Workout Split** | Google Gemini API, HTTP Request | Generates structured, motivating workout notifications tailored to anterior/posterior training days. |
+| `chrome-extension-ai-backend.json` | **Chrome Extension AI Backend** | Webhook, AI Model | Webhook-driven backend connecting a custom Chrome extension to an AI model for real-time structured responses. |
+| `gotrade-portfolio-tracker.json` | **GoTrade.Inv Portfolio Tracker** | HTTP Request, Data Processing | Tracks and organizes GoTrade investment portfolio updates automatically. |
+| `multi-source-research-notification-bot.json` | **Multi-Source Research & Notification Bot** | HTTP Request, AI Model, Messaging | Aggregates research from multiple sources and sends summarized notifications. |
+| `nba-live-ai-updates.json` | **NBA Live AI Updates** | Schedule Trigger, HTTP Request, JavaScript, Slack | Fetches live NBA data, processes top scorer stats via JavaScript, and delivers formatted updates to Slack. |
+| `rss-digest-reddit-content-summarizer.json` | **RSS Digest & Reddit Content Summarizer** | RSS, Reddit, AI Model | Automatically summarizes curated RSS feeds and Reddit community posts into digestible updates. |
+| `upper-lower-workout-split.json` | **Upper / Lower Workout Split** | Google Gemini API, HTTP Request | Generates structured, high-energy HTML workout notifications tailored by upper/lower training day. |
 
 ---
 
@@ -37,7 +37,7 @@ A curated collection of production-ready **n8n automation workflows** built for 
 - **Automation:** n8n
 - **AI & LLMs:** Google Gemini API
 - **Messaging & Collaboration:** Slack, Email
-- **Data & Web:** Google Sheets, Webhooks, Custom JavaScript (Code nodes)
+- **Data & Web:** Google Sheets, Webhooks, RSS, Custom JavaScript (Code nodes)
 
 ---
 
